@@ -1,1 +1,0 @@
-Essa é nossa wiki.
