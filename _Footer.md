@@ -1,0 +1,1 @@
+Esse é o footer da nossa wiki.
