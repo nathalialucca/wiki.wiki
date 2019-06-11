@@ -1,1 +1,1 @@
-Esse é o footer da nossa wiki.
+Equipe de Suporte - Laboratório Bridge
